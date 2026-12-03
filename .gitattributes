@@ -3,4 +3,4 @@
 eth_fraud/ml/wallet_risk_model/*.ckpt filter=lfs diff=lfs merge=lfs -text
 
 # Keep the standalone demo out of GitHub language statistics
-demo_wallet.html linguist-documentation
+demo_wallet.html linguist-vendored linguist-documentation linguist-detectable=false
